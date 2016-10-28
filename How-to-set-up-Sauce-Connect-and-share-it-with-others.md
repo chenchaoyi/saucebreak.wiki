@@ -17,6 +17,7 @@
 # e.g. for macOS:
 ./bin/sc -v -d ./sc_test.pid -i shared_tunnel_id --shared-tunnel
 ```
+* Leave the Sauce Connect running (NOTE: It is recommended that you restart Sauce Connect tunnel each day.)
 
 #### People outside of internal network can now use SauceBreak with their newly created sub-account of yours:
 * Clone SauceBreak and install npm packages for the [README](https://github.com/chenchaoyi/saucebreak/blob/master/README.md#setup)
@@ -35,4 +36,3 @@ UPLOADAPP=true NODE_CONFIG='{"capabilities": {"app": "path_to_your_app"}}' SAUCE
 NODE_ENV=android UPLOADAPP=true NODE_CONFIG='{"capabilities": {"app": "path_to_your_app"}}' SAUCE_CONNECT_PARENT_TUNNEL_ID=parentUser ./node_modules/.bin/magellan --browsers=android_5_1_Linux_Android_Emulator --sauce_tunnel_id=shared_tunnel_id
 ```
 
-NOTE: It is recommended that you restart your Sauce Connect each day.
