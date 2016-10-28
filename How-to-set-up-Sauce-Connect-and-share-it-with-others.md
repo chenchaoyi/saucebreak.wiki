@@ -30,9 +30,9 @@ export SAUCE_ACCESS_KEY=subaccount_access_key
 ```bash
 # Start command line
 # for iOS:
-UPLOADAPP=true NODE_CONFIG='{"capabilities": {"app": "path_to_your_app"}}' SAUCE_CONNECT_PARENT_TUNNEL_ID=parentUser ./node_modules/.bin/magellan --browsers=iphone_9_3_iOS_iPhone_Simulator --sauce_tunnel_id=shared_tunnel_id
+UPLOADAPP=true APP_PATH=path_to_your_app SAUCE_CONNECT_PARENT_TUNNEL_ID=parentUser ./node_modules/.bin/magellan --browsers=iphone_9_3_iOS_iPhone_Simulator --sauce_tunnel_id=shared_tunnel_id
 
 # for Android:
-NODE_ENV=android UPLOADAPP=true NODE_CONFIG='{"capabilities": {"app": "path_to_your_app"}}' SAUCE_CONNECT_PARENT_TUNNEL_ID=parentUser ./node_modules/.bin/magellan --browsers=android_5_1_Linux_Android_Emulator --sauce_tunnel_id=shared_tunnel_id
+NODE_ENV=android UPLOADAPP=true APP_PATH=path_to_your_app SAUCE_CONNECT_PARENT_TUNNEL_ID=parentUser ./node_modules/.bin/magellan --browsers=android_5_1_Linux_Android_Emulator --sauce_tunnel_id=shared_tunnel_id
 ```
 
