@@ -8,13 +8,15 @@
 #### Create Sauce Labs Sub-account from your account:
 * Go to `My Account` from your Sauce Labs account page and click on `Add User`.
 ![account](https://cloud.githubusercontent.com/assets/1484624/19796238/b46dd848-9c97-11e6-9885-85979ebf4066.jpg)
-* This will be a sub-account under your Sauce Labs account. You can create multiple sub-account if you want to do this for different people.
+* This will be a sub-account under your Sauce Labs account. You can create multiple sub-accounts if needed for different people.
 
 #### Setup Sauce Connect Tunnel:
 * Download Sauce Connect command line tool from [Sauce Labs website](https://wiki.saucelabs.com/display/DOCS/Setting+Up+Sauce+Connect) and unzip it
-* Start Sauce Connect tunnel **on your machine** and wait until the tunnel is up
+* Start Sauce Connect tunnel **on any machine that has internal network access** and wait until the tunnel is up
 ```bash
 # e.g. for macOS:
+export SAUCE_USERNAME=your_user_name
+export SAUCE_ACCESS_KEY=your_access_key
 ./bin/sc -v -d ./sc_test.pid -i shared_tunnel_id --shared-tunnel
 ```
 * Leave the Sauce Connect running (NOTE: It is recommended that you restart Sauce Connect tunnel each day.)
